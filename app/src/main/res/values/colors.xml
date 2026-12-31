@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main">#F2FFF2</color>
+    <color name="splashscreen">#E9FFE9</color>
+
+    <!-- Figma Theme Colors -->
+    <color name="teal_start">#06838B</color>
+    <color name="teal_center">#0B9493</color>
+    <color name="teal_end">#0DA69A</color>
+    <color name="teal_title">#0F7076</color>
+    <color name="input_bg">#FFF9F9</color>
+    <color name="border_gray">#8B8A8A</color>
+    <color name="hint_gray">#80000000</color>
+    <color name="text_black">#000000</color>
+</resources>

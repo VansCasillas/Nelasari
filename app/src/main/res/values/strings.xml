@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Nelasari</string>
+    <string name="welcome_back">Selamat Datang kembali</string>
+    <string name="daftar_akun">Daftar Akun</string>
+    <string name="username_or_email">Username/Email</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="kata_sandi">Kata sandi</string>
+    <string name="masukan_username_email">Masukan username/ email</string>
+    <string name="masukan_username">Masukan username</string>
+    <string name="masukan_email">Masukan email</string>
+    <string name="masukan_kata_sandi">Masukan kata sandi</string>
+    <string name="ingatkan_saya">Ingatkan saya</string>
+    <string name="lupa_kata_sandi">Lupa kata sandi</string>
+    <string name="masuk">Masuk</string>
+    <string name="daftar">Daftar</string>
+    <string name="masuk_dengan_google">Masuk dengan Google</string>
+    <string name="sudah_memiliki_akun">Sudah memiliki akun?</string>
+    <string name="belum_memiliki_akun">Belum memiliki akun?</string>
+    <string name="beranda">Beranda</string>
+    <string name="riwayat">Riwayat</string>
+    <string name="scan">Scan</string>
+    <string name="saran_ai">Saran AI</string>
+    <string name="profil">Profil</string>
+    <string name="default_web_client_id">928967663543-e236694tpq8pdtmk31gefqifujpk9a41.apps.googleusercontent.com</string>
+
+    <!-- Fragment Placeholder Strings -->
+    <string name="title_beranda">Halaman Beranda</string>
+    <string name="desc_beranda">Selamat datang di NelaSari! Halaman utama ini siap diisi dengan ringkasan fitur &amp; rekomendasi.</string>
+    <string name="title_riwayat">Halaman Riwayat</string>
+    <string name="desc_riwayat">Daftar riwayat scan dan analisis tanaman kamu akan ditampilkan di halaman ini.</string>
+    <string name="title_scan">Halaman Scan</string>
+    <string name="desc_scan">Fitur pemindaian tanaman dengan AI siap diintegrasikan di sini.</string>
+    <string name="title_saran_ai">Halaman Saran AI</string>
+    <string name="desc_saran_ai">Dapatkan saran dan perawatan berbasis AI untuk tanaman kamu di halaman ini.</string>
+    <string name="title_profil">Halaman Profil</string>
+    <string name="desc_profil">Pengaturan akun, informasi pengguna, dan preferensi aplikasi berada di sini.</string>
+</resources>
