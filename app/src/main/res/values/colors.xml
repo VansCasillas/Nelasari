@@ -14,4 +14,9 @@
     <color name="border_gray">#8B8A8A</color>
     <color name="hint_gray">#80000000</color>
     <color name="text_black">#000000</color>
+
+    <!-- Profile Colors (Figma) -->
+    <color name="profile_border">#B9DCD3</color>
+    <color name="text_dark">#2C2C2C</color>
+    <color name="text_muted">#6B6B6B</color>
 </resources>
